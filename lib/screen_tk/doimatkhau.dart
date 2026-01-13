@@ -64,7 +64,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
         await passwordChangeService.changeUsername(userId, newUsername);
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
-            content: Text('Đổi biệt danh khẩu thành công'),
+            content: Text('Đổi biệt danh thành công'),
             backgroundColor: Colors.green,
           ),
         );

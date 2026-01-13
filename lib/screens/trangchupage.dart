@@ -28,11 +28,11 @@ class _HomePageState extends State<HomePage>
     ItemCarousel(
         id: '',
         image:
-            'https://307a0e78.vws.vegacdn.vn/view/v2/image/img.media/ngon-tinh-sac.jpg'),
+            'https://cdn.popsww.com/blog/sites/2/2021/03/nhung-bo-truyen-tranh-trung-quoc-hay-nhat-2021_Website.jpg'),
     ItemCarousel(
         id: '',
         image:
-            'https://canhrau.com/wp-content/uploads/2022/01/truyen-tranh-ngon-tinh-thanh-xuan-vuon-truong-trung-quoc-hinh-2.png'),
+            'https://cdn.popsww.com/blog/sites/2/2022/03/truyen-tranh-ve-dep_Website.jpg'),
   ];
 
   Widget Search() {
